@@ -1,19 +1,38 @@
-This directory includes a few sample datasets to get you started.
+## Universidad Nacional de Colombia
+Asignatura Programación de Computadores
 
-*   `california_housing_data*.csv` is California housing data from the 1990 US
-    Census; more information is available at:
-    https://docs.google.com/document/d/e/2PACX-1vRhYtsvc5eOR2FWNCwaBiKL6suIOrxJig8LcSBbmCbyYsayia_DvPOOBlXZ4CAlQ5nlDD8kTaIDRwrN/pub
+## Grupo 12
+- Samuel Fernando Prieto Celeita - Ingeniería Eléctrica
+- Fredy Alejandro Vásquez Oviedo - Ingeniería Mecánica
 
-*   `mnist_*.csv` is a small sample of the
-    [MNIST database](https://en.wikipedia.org/wiki/MNIST_database), which is
-    described at: http://yann.lecun.com/exdb/mnist/
+## Objetivo
+Crear un programa en Python que simule el funcionamiento de un motor de corriente continua por medio de inercia.
 
-*   `anscombe.json` contains a copy of
-    [Anscombe's quartet](https://en.wikipedia.org/wiki/Anscombe%27s_quartet); it
-    was originally described in
+## Modelo matemático
 
-    Anscombe, F. J. (1973). 'Graphs in Statistical Analysis'. American
-    Statistician. 27 (1): 17-21. JSTOR 2682899.
+Ecuación mecánica:
+J * dw/dt = Kt * I - b * w - Tc
 
-    and our copy was prepared by the
-    [vega_datasets library](https://github.com/altair-viz/vega_datasets/blob/4f67bdaad10f45e3549984e17e1b3088c731503d/vega_datasets/_data/anscombe.json).
+Ecuación Eléctrica
+L * dI/dt = V - R * I - Ke * w
+
+## Funciones del programa
+1. Configurar el motor.
+2. Validar datos.
+3. Calcular corriente y velocidad.
+4. Simular el arranque.
+5. Mostrar resultados.
+6. Calcular el tiempo de subida.
+7. Comparar dos cargas.
+8. Detectar sobrecorriente.
+9. Ejecutar pruebas.
+
+## Herramientas
+1. Python
+2. Google Colab
+3. Asistente IA Google Colab
+4. ChatGPT
+
+## Uso de inteligencia artificial
+1. Se uso ChatGPT para comprender las ecuaciones tanto mecánicas como eléctricas.
+2. Se uso el asistente de Colab para detectar errores y corregirlos, así como también a auto completar en momentos en los que se repetía el código
